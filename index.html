@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Gerencia de Sistemas de Información</title>
+    
+    <!-- Fuentes de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Configuración de Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Manrope', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: '#1a1a1c',
+                        darker: '#111112',
+                        brand: '#e5e7eb',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Estilos personalizados sutiles */
+        body {
+            background-color: #111112;
+            color: #f3f4f6;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .hero-bg {
+            /* Imagen de fondo orientada a tecnología, código y sistemas */
+            background-image: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(17,17,18,1) 100%), url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px -10px rgba(0,0,0,0.5);
+            border-color: rgba(255,255,255,0.2);
+        }
+        .tab-active {
+            background-color: white;
+            color: black;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden">
+
+    <!-- HERO SECTION -->
+    <main class="relative w-full h-[95vh] md:h-screen min-h-[700px] m-0 md:p-4 box-border">
+        <div class="hero-bg w-full h-full md:rounded-[2.5rem] relative overflow-hidden flex flex-col justify-between p-6 md:p-12 border border-gray-800">
+            
+            <!-- Navbar -->
+            <nav class="flex justify-between items-center z-10 w-full max-w-7xl mx-auto">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-white text-black flex items-center justify-center font-black text-xl shadow-lg shadow-white/20">
+                        A
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-bold tracking-widest text-sm uppercase leading-none">Albert J.</span>
+                        <span class="text-xs text-gray-400">Portafolio UPLA</span>
+                    </div>
+                </div>
+
+                <div class="hidden md:flex glass-nav rounded-full px-8 py-3 gap-8 text-sm text-gray-300 font-medium">
+                    <a href="#hero" class="hover:text-white transition">Inicio</a>
+                    <a href="#about" class="hover:text-white transition">Perfil</a>
+                    <a href="#blog" class="hover:text-white transition">Unidades Académicas</a>
+                </div>
+
+                <a href="#blog" class="bg-white text-black px-6 py-3 rounded-full text-sm font-bold flex items-center gap-2 hover:bg-gray-200 transition shadow-[0_0_20px_rgba(255,255,255,0.3)]">
+                    VER TEMAS <span class="text-lg leading-none">↗</span>
+                </a>
+            </nav>
+
+            <!-- Hero Content -->
+            <div class="z-10 w-full max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-end pb-8">
+                <div class="max-w-3xl">
+                    <p class="text-blue-400 font-bold tracking-widest text-sm mb-4 uppercase">Gerencia de Sistemas de Información</p>
+                    <h1 class="text-5xl md:text-7xl lg:text-8xl font-medium tracking-tight leading-[1.05] mb-6">
+                        Portafolio de <br>
+                        <span class="text-gray-400">Tecnología TI</span>
+                    </h1>
+                    
+                    <div class="flex flex-wrap gap-3 mt-8">
+                        <span class="glass-nav px-5 py-2 rounded-full text-sm font-medium border border-gray-500/30 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-green-400"></span> Albert Chuquiyauri
+                        </span>
+                        <span class="glass-nav px-5 py-2 rounded-full text-sm font-medium border border-gray-500/30">Cod: p00904j</span>
+                        <span class="glass-nav px-5 py-2 rounded-full text-sm font-medium border border-gray-500/30">Ciclo Académico 2024</span>
+                    </div>
+                </div>
+
+                <!-- Emulating the slider cards from the reference image, updated with IT images -->
+                <div class="hidden lg:flex gap-4 items-end mt-12 md:mt-0">
+                    <div class="flex flex-col">
+                        <div class="flex items-center gap-4 text-xs font-bold mb-3 text-gray-400">
+                            <span>01</span>
+                            <div class="w-24 h-[1px] bg-white/50"></div>
+                            <span>02</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <!-- Tarjeta Unidad 1: Redes/Nube -->
+                            <div class="glass-nav p-3 rounded-2xl flex gap-4 items-center w-72 cursor-pointer border border-white/20 hover:bg-white/10 transition">
+                                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop" class="w-16 h-16 rounded-xl object-cover" alt="Sistemas">
+                                <div>
+                                    <h4 class="font-bold text-sm text-white">Unidad 1</h4>
+                                    <p class="text-xs text-gray-400 mt-1">Infraestructura y Nube</p>
+                                </div>
+                            </div>
+                            <!-- Tarjeta Unidad 2: Data/BI -->
+                            <div class="glass-nav p-3 rounded-2xl flex gap-4 items-center w-72 cursor-pointer border border-white/5 opacity-60 hover:opacity-100 transition">
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop" class="w-16 h-16 rounded-xl object-cover" alt="Negocios">
+                                <div>
+                                    <h4 class="font-bold text-sm text-white">Unidad 2</h4>
+                                    <p class="text-xs text-gray-400 mt-1">Business Intelligence</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="w-full bg-darker py-24 px-6 md:px-12 border-b border-gray-800/50">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-16">
+            
+            <div class="md:w-1/3 text-gray-400">
+                <p class="text-xs font-bold mb-2 uppercase tracking-widest text-blue-500">(01)</p>
+                <h3 class="text-white text-xl font-bold mb-6">Perfil Profesional</h3>
+                <p class="text-sm leading-relaxed">
+                    Soy <strong class="text-white">Albert Jeankarlo Chuquiyauri Lagunas</strong>, estudiante de la Universidad Peruana Los Andes (UPLA) con código <strong class="text-white">p00904j</strong>. Este portafolio documenta mi desarrollo de competencias en el curso de Gerencia de Sistemas de Información, abarcando la gestión de TI y la analítica de datos.
+                </p>
+            </div>
+
+            <div class="md:w-2/3">
+                <h2 class="text-3xl md:text-5xl font-light leading-tight text-gray-500">
+                    <strong class="text-white font-semibold">La Gerencia de TI</strong> no se trata solo de cables y servidores; es la capacidad de <strong class="text-white font-semibold">alinear la tecnología</strong> con los <strong class="text-white font-semibold">objetivos del negocio</strong> para generar verdadero valor y ventaja competitiva.
+                </h2>
+                
+                <div class="mt-12 flex items-center gap-6">
+                    <a href="#blog" class="inline-flex items-center gap-4 border border-gray-600 rounded-full pl-6 pr-2 py-2 hover:bg-white hover:text-black transition duration-300 group">
+                        <span class="text-sm font-bold uppercase tracking-wider">Ver Bitácora</span>
+                        <div class="w-10 h-10 rounded-full bg-white text-black flex items-center justify-center group-hover:bg-black group-hover:text-white transition">
+                            <span class="text-lg leading-none">↓</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BLOG / PORTFOLIO SECTION -->
+    <section id="blog" class="w-full bg-dark py-24 px-6 md:px-12 min-h-screen">
+        <div class="max-w-7xl mx-auto">
+            
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+                <div>
+                    <p class="text-xs font-bold mb-2 uppercase tracking-widest text-blue-500">(02) Unidades</p>
+                    <h2 class="text-4xl md:text-5xl font-bold text-white">Bitácora de Aprendizaje</h2>
+                </div>
+                
+                <!-- Tabs para las unidades -->
+                <div class="flex bg-darker p-1 rounded-full border border-gray-800">
+                    <button onclick="showTab('unidad1')" id="btn-unidad1" class="tab-active px-6 py-2.5 rounded-full text-sm font-bold transition shadow-sm">Unidad 01</button>
+                    <button onclick="showTab('unidad2')" id="btn-unidad2" class="text-gray-400 hover:text-white px-6 py-2.5 rounded-full text-sm font-bold transition">Unidad 02</button>
+                </div>
+            </div>
+
+            <!-- UNIDAD 1 CONTENT -->
+            <div id="unidad1" class="grid grid-cols-1 md:grid-cols-2 gap-6 transition-opacity duration-500">
+                
+                <!-- Semana 1 -->
+                <article class="bg-darker border border-gray-800 rounded-3xl p-8 card-hover relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-8 text-8xl font-black text-gray-800/30 group-hover:text-blue-900/10 transition">01</div>
+                    <div class="relative z-10">
+                        <span class="inline-block px-3 py-1 bg-gray-800/50 border border-gray-700 text-xs rounded-full text-gray-300 mb-4 font-medium">Semana 1</span>
+                        <h3 class="text-2xl font-bold mb-4">Sistemas de Información en la Empresa</h3>
+                        <p class="text-gray-400 text-sm mb-6 line-clamp-3">
+                            En la primera semana abordamos cómo la información es el activo más valioso de una organización. Exploramos qué son los Sistemas de Información (SI), sus tipos fundamentales (TPS, MIS, DSS, ESS) y sus componentes básicos: hardware, software, bases de datos, telecomunicaciones y el recurso humano.
+                        </p>
+                        <ul class="text-sm text-gray-500 space-y-2 mb-8">
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> La información en la empresa</li>
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Sistemas de Información</li>
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Tipos y Componentes</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Semana 2 -->
+                <article class="bg-darker border border-gray-800 rounded-3xl p-8 card-hover relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-8 text-8xl font-black text-gray-800/30 group-hover:text-blue-900/10 transition">02</div>
+                    <div class="relative z-10">
+                        <span class="inline-block px-3 py-1 bg-gray-800/50 border border-gray-700 text-xs rounded-full text-gray-300 mb-4 font-medium">Semana 2</span>
+                        <h3 class="text-2xl font-bold mb-4">El Salto a la Nube (Cloud Computing)</h3>
+                        <p class="text-gray-400 text-sm mb-6 line-clamp-3">
+                            La computación en la nube ha revolucionado la gestión de TI. En este tema investigamos cómo las empresas externalizan recursos mediante internet, analizando los modelos de servicio principales (SaaS, PaaS, IaaS) y los modelos de despliegue: Nube Pública, Privada e Híbrida.
+                        </p>
+                        <ul class="text-sm text-gray-500 space-y-2 mb-8">
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Computación en la nube</li>
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Modelos de Despliegue</li>
+                            <li class="flex items-center gap-3 opacity-0 select-none">Espacio</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Semana 3 -->
+                <article class="bg-darker border border-gray-800 rounded-3xl p-8 card-hover relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-8 text-8xl font-black text-gray-800/30 group-hover:text-blue-900/10 transition">03</div>
+                    <div class="relative z-10">
+                        <span class="inline-block px-3 py-1 bg-gray-800/50 border border-gray-700 text-xs rounded-full text-gray-300 mb-4 font-medium">Semana 3</span>
+                        <h3 class="text-2xl font-bold mb-4">Administración en la Nube y Tecnología</h3>
+                        <p class="text-gray-400 text-sm mb-6 line-clamp-3">
+                            Migrar a la nube es solo el primer paso; gestionarla adecuadamente es el verdadero reto. Analizamos las funciones administrativas necesarias para mantener servicios cloud seguros y operativos, abarcando conceptos de tecnología subyacente como la virtualización de servidores.
+                        </p>
+                        <ul class="text-sm text-gray-500 space-y-2 mb-8">
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Administración en la nube</li>
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Funciones operativas</li>
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Tecnología (Virtualización)</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Semana 4 -->
+                <article class="bg-darker border border-gray-800 rounded-3xl p-8 card-hover relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-8 text-8xl font-black text-gray-800/30 group-hover:text-blue-900/10 transition">04</div>
+                    <div class="relative z-10">
+                        <span class="inline-block px-3 py-1 bg-gray-800/50 border border-gray-700 text-xs rounded-full text-gray-300 mb-4 font-medium">Semana 4</span>
+                        <h3 class="text-2xl font-bold mb-4">Infraestructura de TI Moderna</h3>
+                        <p class="text-gray-400 text-sm mb-6 line-clamp-3">
+                            Se definió qué compone la infraestructura tecnológica moderna. Comparamos los centros de datos on-premise (locales) con infraestructuras en la nube, detallando sus componentes críticos: almacenamiento, redes, plataformas de SO y aplicaciones empresariales.
+                        </p>
+                        <ul class="text-sm text-gray-500 space-y-2 mb-8">
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Infraestructura de TI</li>
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Modelos de Despliegue y Componentes</li>
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Tipos de infraestructura TI</li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- UNIDAD 2 CONTENT (Hidden by default) -->
+            <div id="unidad2" class="hidden grid-cols-1 md:grid-cols-2 gap-6 transition-opacity duration-500">
+                
+                <!-- Semana 5 -->
+                <article class="bg-darker border border-gray-800 rounded-3xl p-8 card-hover relative overflow-hidden group md:col-span-2">
+                    <div class="absolute top-0 right-0 p-8 text-9xl font-black text-gray-800/30 group-hover:text-green-900/10 transition">05</div>
+                    <div class="relative z-10 w-full md:w-2/3">
+                        <span class="inline-block px-3 py-1 bg-gray-800/50 border border-gray-700 text-xs rounded-full text-gray-300 mb-4 font-medium text-green-400">Semana 5 / Unidad II</span>
+                        <h3 class="text-3xl font-bold mb-4">Inteligencia de Negocios y Base de Datos</h3>
+                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">
+                            Para iniciar la Unidad 2, dimos el salto de la infraestructura operativa al análisis de datos estratégicos. Analizamos cómo los sistemas de información apoyan directamente a los negocios para darles una ventaja competitiva en el mercado. <br><br>
+                            Profundizamos en los fundamentos de la <strong class="text-white">Inteligencia de Negocios (Business Intelligence)</strong>: el diseño y arquitectura de bases de datos relacionales, el rol crucial de la administración de la información, y cómo técnicas avanzadas (Data Mining, Data Warehouses) permiten extraer conocimiento útil a partir de grandes volúmenes de datos.
+                        </p>
+                        
+                        <div class="bg-[#151517] p-5 rounded-2xl border border-gray-800 w-fit">
+                            <h4 class="text-white text-xs font-bold mb-3 uppercase tracking-wider text-gray-500">Desempeños Logrados:</h4>
+                            <ul class="text-sm text-gray-400 space-y-3">
+                                <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-green-500"></span> Los sistemas de información en los negocios</li>
+                                <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-teal-500"></span> Fundamentos de inteligencia de negocios</li>
+                                <li class="flex items-center gap-3"><span class="w-2 h-2 rounded-full bg-emerald-500"></span> Bases de datos y administración de la información</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-gray-800 py-12 px-6 md:px-12 text-center text-gray-500 text-sm bg-darker">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <p>&copy; 2024 Albert Jeankarlo Chuquiyauri Lagunas. UPLA.</p>
+            <div class="flex gap-4">
+                <span class="bg-gray-800 text-white px-3 py-1 rounded-md text-xs font-bold border border-gray-700">Cod: p00904j</span>
+                <span class="bg-gray-800 text-white px-3 py-1 rounded-md text-xs font-bold border border-gray-700">Ingeniería / Sistemas</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT para los Tabs -->
+    <script>
+        function showTab(tabId) {
+            // Esconder todas las unidades
+            document.getElementById('unidad1').classList.add('hidden');
+            document.getElementById('unidad1').classList.remove('grid');
+            
+            document.getElementById('unidad2').classList.add('hidden');
+            document.getElementById('unidad2').classList.remove('grid');
+            
+            // Mostrar la seleccionada
+            document.getElementById(tabId).classList.remove('hidden');
+            document.getElementById(tabId).classList.add('grid');
+
+            // Resetear estilos de botones
+            const btn1 = document.getElementById('btn-unidad1');
+            const btn2 = document.getElementById('btn-unidad2');
+            
+            btn1.className = 'text-gray-400 hover:text-white px-6 py-2.5 rounded-full text-sm font-bold transition';
+            btn2.className = 'text-gray-400 hover:text-white px-6 py-2.5 rounded-full text-sm font-bold transition';
+
+            // Activar botón clickeado
+            if(tabId === 'unidad1') {
+                btn1.className = 'tab-active px-6 py-2.5 rounded-full text-sm font-bold transition shadow-sm';
+            } else {
+                btn2.className = 'tab-active px-6 py-2.5 rounded-full text-sm font-bold transition shadow-sm';
+            }
+        }
+    </script>
+</body>
+</html>
